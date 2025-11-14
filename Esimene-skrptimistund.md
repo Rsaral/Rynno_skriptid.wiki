@@ -52,3 +52,6 @@ else:
     print(type(place))### 
 
 <img width="1155" height="444" alt="image" src="https://github.com/user-attachments/assets/985ed517-f89e-45da-a322-ff93ac0b6341" />
+<img width="750" height="546" alt="image" src="https://github.com/user-attachments/assets/931730e9-1652-4589-ba3d-1db5be9b2e7d" />
+<img width="603" height="497" alt="image" src="https://github.com/user-attachments/assets/9c6a978d-6a82-4a17-aab8-6720a6abd38e" />
+
