@@ -50,3 +50,5 @@ else:
     print(type(age))
     print(type(height))
     print(type(place))### 
+
+<img width="1155" height="444" alt="image" src="https://github.com/user-attachments/assets/985ed517-f89e-45da-a322-ff93ac0b6341" />
